@@ -335,7 +335,7 @@ p {
 }
 
 .hero-subtitle {
-    font-size: 1.25rem;
+    font-size: 1.05rem;
     color: var(--light-gray);
     margin-bottom: var(--spacing-lg);
     font-weight: 400;
@@ -563,7 +563,7 @@ section {
 }
 
 .about-text p {
-    font-size: 1.1rem;
+    font-size: 1rem;
     margin-bottom: var(--spacing-md);
     color: var(--light-dark);
     text-align: justify;
