@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Suites - Soft Touch Hotel</title>
+    <link rel="icon" type="image/jpg+xml" href="media/logo-f.jpg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="logo-animation">
+                <svg width="80" height="80" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="23" stroke="#FFDF00" stroke-width="2" fill="none" class="logo-circle"/>
+                    <path d="M15 20h20M15 25h20M15 30h20" stroke="#FFDF00" stroke-width="1.5" stroke-linecap="round" class="logo-lines"/>
+                    <circle cx="25" cy="25" r="8" stroke="#FFDF00" stroke-width="1" fill="none" class="logo-inner"/>
+                    <text x="25" y="42" text-anchor="middle" fill="#FFDF00" font-size="6" font-family="serif">ST</text>
+                </svg>
+            </div>
+            <div class="loading-text">
+                <span class="loading-letter">S</span>
+                <span class="loading-letter">U</span>
+                <span class="loading-letter">I</span>
+                <span class="loading-letter">T</span>
+                <span class="loading-letter">E</span>
+                <span class="loading-letter">S</span>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="23" stroke="#FFDF00" stroke-width="2" fill="none"/>
+                    <path d="M15 20h20M15 25h20M15 30h20" stroke="#FFDF00" stroke-width="1.5" stroke-linecap="round"/>
+                    <circle cx="25" cy="25" r="8" stroke="#FFDF00" stroke-width="1" fill="none"/>
+                    <text x="25" y="42" text-anchor="middle" fill="#FFDF00" font-size="6" font-family="serif">ST</text>
+                </svg>
+                <span class="logo-text">Soft Touch Suites</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="hotel.html" class="nav-link">Hotel</a>
+                <a href="restaurant.html" class="nav-link">Restaurant</a>
+                <a href="lounge.html" class="nav-link">Lounge</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero overview-hero">
+        <div class="hero-content">
+            <h1 class="hero-title dynamic-text">Luxury Suites &amp; Comfort</h1>
+            <p class="hero-subtitle">Step into a world of refined elegance and discover our exclusive suites designed for your ultimate relaxation.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary pulse-animation">Book a Suite</button>
+                <button class="btn btn-secondary">View Amenities</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <picture>
+                <source srcset="media/suites-sitting-room.jpg" media="(max-width: 768px)">
+                <img src="media/suites-sitting-room.jpg" alt="Luxury suite" class="hero-img-desktop">
+            </picture>
+            <div class="image-overlay"></div>
+        </div>  
+    </section>
+
+    <!-- Suites Overview Section -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="fade-in-element">The Art of Suite Living</h2>
+                    <p class="fade-in-element">Our suites offer a harmonious blend of sophistication and comfort, featuring spacious layouts, premium furnishings, and breathtaking city views. Each suite is meticulously designed to provide a sanctuary for both leisure and business travelers.</p>
+                    <p class="fade-in-element">Enjoy personalized services, private lounges, and exclusive amenities that set our suites apart as the pinnacle of luxury accommodation in Benin City.</p>
+                    <div class="stats">
+                        <div class="stat fade-in-element">
+                            <span class="stat-number counter" data-target="20">0</span>
+                            <span class="stat-label">Signature Suites</span>
+                        </div>
+                        <div class="stat fade-in-element">
+                            <span class="stat-number counter" data-target="2">0</span>
+                            <span class="stat-label">Presidential Suites</span>
+                        </div>
+                        <div class="stat fade-in-element">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">Concierge</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="media/gallery-2.jpg" alt="Suite Living Room">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Suite Types Section -->
+    <section class="accommodations">
+        <div class="container">
+            <h2 class="section-title">Our Suite Collection</h2>
+            <div class="dishes-grid">
+                <div class="dish-card">
+                    <img src="media/suites-sitting-room.jpg" alt="Family Suite">
+                    <div class="dish-info">
+                        <h3>Family Suite</h3>
+                        <p>Experience the height of luxury in our two-bedroom Family Suite, featuring a private dining area, jacuzzi, and dedicated butler service.</p>
+                        <span class="price">₦80,000 / night</span>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <img src="media/presidency-room.jpg" alt="Presidential Suite">
+                    <div class="dish-info">
+                        <h3>Presidential Suite</h3>
+                        <p>Elegantly appointed with a king-sized bed, spacious living room, and panoramic city views. Perfect for guests seeking comfort and style.</p>
+                        <span class="price">₦35,000 / night</span>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <img src="media/gallery-1.jpg" alt="Executive Suite">
+                    <div class="dish-info">
+                        <h3>Executive Suite</h3>
+                        <p>Ideal for business travelers, this suite offers a work desk, lounge area, and access to our exclusive club lounge.</p>
+                        <span class="price">₦30,000 / night</span>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <img src="media/standard-room.jpg" alt="Standard Suite">
+                    <div class="dish-info">
+                        <h3>Standard Suite</h3>
+                        <p>Experience the height of luxury in our two-bedroom Standard Suite, featuring a private dining area, jacuzzi, and dedicated butler service.</p>
+                        <span class="price">₦25,000 / night</span>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <img src="media/standard-room-3.jpg" alt="Kings Suite">
+                    <div class="dish-info">
+                        <h3>Kings Suite</h3>
+                        <p>Elegantly appointed with a king-sized bed, spacious living room, and panoramic city views. Perfect for guests seeking comfort and style.</p>
+                        <span class="price">₦20,000 / night</span>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <img src="media/room-2.jpg" alt="Queens Suite">
+                    <div class="dish-info">
+                        <h3>Queens Suite</h3>
+                        <p>Ideal for business travelers, this suite offers a work desk, lounge area, and access to our exclusive club lounge.</p>
+                        <span class="price">₦15,000 / night</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Suite Amenities</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-bath feature-icon" style="color: var(--gold);"></i>
+                    <h3>Jacuzzi &amp; Spa</h3>
+                    <p>Relax in your private jacuzzi or enjoy rejuvenating treatments at our world-class spa.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-tv feature-icon" style="color: var(--gold);"></i>
+                    <h3>Smart Entertainment</h3>
+                    <p>Enjoy premium channels, high-speed Wi-Fi, and smart room controls for your convenience.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-utensils feature-icon" style="color: var(--gold);"></i>
+                    <h3>Private Dining</h3>
+                    <p>Order gourmet meals to your suite or dine in our exclusive lounge areas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+     <section id="contact" class="contact">
+        <div class="container">
+            <div class="map-prominent" style="margin-bottom: 2.5rem; text-align: center;">
+                <h2 style="font-size:2rem; margin-bottom:1rem;">Find Us</h2>
+                <div style="width:100%; max-width:900px; margin:0 auto; border-radius:16px; overflow:hidden; box-shadow:0 4px 24px rgba(0,0,0,0.12);">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.9304174553017!2d5.60473357499187!3d6.402966593587705!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1040d3b6f7092e95%3A0x1543ab58ee3ff3d9!2sSoft%20Touch%20Hotel%20and%20Suites!5e0!3m2!1sen!2sng!4v1756915795472!5m2!1sen!2sng"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <div style="margin-top:1rem; font-size:1.1rem; color: var(--light-gray);"> 3, 24th street, EDPA Quarters, Benin City, Nigeria </div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Book a Suite</h2>
+                    <p>Reserve your suite and enjoy an unforgettable stay in luxury and comfort.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <h4>Reservations</h4>
+                            <p>0813 270 0321</p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>Hotel Address</h4>
+                            <p>3, 24th street, EDPA Quarters, Benin City, Nigeria</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="suite-booking-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="date" id="checkin-date" name="checkin-date" placeholder="Check-in Date" onfocus="(this.type='date')" onblur="(this.type='text')" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="date" id="checkout-date" name="checkout-date" placeholder="Check-out Date" onfocus="(this.type='date')" onblur="(this.type='text')" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="guests" name="guests" required>
+                                <option value="">Number of Guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                            </select>
+                        </div>
+                         <div class="form-group">
+                            <select id="suite-type" name="suite-type" required>
+                                <option value="">Select Suite Type</option>
+                                <option value="presidential">Presidential Suite</option>
+                                <option value="signature">Signature Suite</option>
+                                <option value="executive">Executive Suite</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Special Requests" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Check Availability</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section> 
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="25" cy="25" r="23" stroke="#FFDF00" stroke-width="2" fill="none"/>
+                            <path d="M15 20h20M15 25h20M15 30h20" stroke="#FFDF00" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="25" cy="25" r="8" stroke="#FFDF00" stroke-width="1" fill="none"/>
+                            <text x="25" y="42" text-anchor="middle" fill="#FFDF00" font-size="6" font-family="serif">ST</text>
+                        </svg>
+                        <span>Soft Touch Hotel</span>
+                    </div>
+                    <p>Creating extraordinary experiences since 2025</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="hotel.html">Hotel</a></li>
+                        <li><a href="suites.html">Suites</a></li>
+                        <li><a href="lounge.html">Lounge</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>0813 270 0321</li>
+                        <li>info@timelessluxury.com</li>
+                        <li> 3, 24th street, EDPA Quarters, Benin City, Nigeria</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                            <a href="https://www.instagram.com/timelessluxurybenincity" target="_blank"><i class="fab fa-instagram" style="color: #E4405F;"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-tiktok" style="color: #e9e7e7;"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-snapchat" style="color: #FFFC00;"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-facebook" style="color: #1877F3;"></i></a>
+                     </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Soft Touch Hotel. All rights reserved. | Designed by Elikiba&trade;</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/23409074056338" class="whatsapp-float" target="_blank" aria-label="Contact us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Timeless Luxury - Premier Dining Experience</title>
-    <link rel="icon" type="image/svg+xml" href="media/logo-t.png">
+    <title>Soft Touch Hotel - Premier Hotel Experience</title>
+    <link rel="icon" type="image/jpg+xml" href="media/logo-f.jpg">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,18 +20,20 @@
                     <circle cx="25" cy="25" r="23" stroke="#FFDF00" stroke-width="2" fill="none" class="logo-circle"/>
                     <path d="M15 20h20M15 25h20M15 30h20" stroke="#FFDF00" stroke-width="1.5" stroke-linecap="round" class="logo-lines"/>
                     <circle cx="25" cy="25" r="8" stroke="#FFDF00" stroke-width="1" fill="none" class="logo-inner"/>
-                    <text x="25" y="42" text-anchor="middle" fill="#FFDF00" font-size="6" font-family="serif">TL</text>
+                    <text x="25" y="42" text-anchor="middle" fill="#FFDF00" font-size="6" font-family="serif">ST</text>
                 </svg>
             </div>
             <div class="loading-text">
+                <span class="loading-letter">S</span>
+                <span class="loading-letter">O</span>
+                <span class="loading-letter">F</span>
                 <span class="loading-letter">T</span>
-                <span class="loading-letter">I</span>
-                <span class="loading-letter">M</span>
-                <span class="loading-letter">E</span>
-                <span class="loading-letter">L</span>
-                <span class="loading-letter">E</span>
-                <span class="loading-letter">S</span>
-                <span class="loading-letter">S</span>
+                <span class="loading-letter">T</span>
+                <span class="loading-letter">O</span>
+                <span class="loading-letter">U</span>
+                <span class="loading-letter">C</span>
+                <span class="loading-letter">H</span>
+
             </div>
             <div class="loading-bar">
                 <div class="loading-progress"></div>
@@ -47,16 +49,15 @@
                     <circle cx="25" cy="25" r="23" stroke="#FFDF00" stroke-width="2" fill="none"/>
                     <path d="M15 20h20M15 25h20M15 30h20" stroke="#FFDF00" stroke-width="1.5" stroke-linecap="round"/>
                     <circle cx="25" cy="25" r="8" stroke="#FFDF00" stroke-width="1" fill="none"/>
-                    <text x="25" y="42" text-anchor="middle" fill="#FFDF00" font-size="6" font-family="serif">TL</text>
+                    <text x="25" y="42" text-anchor="middle" fill="#FFDF00" font-size="6" font-family="serif">ST</text>
                 </svg>
-                <span class="logo-text">Timeless Luxury</span>
+                <span class="logo-text">Soft Touch Hotel</span>
             </div>
             <div class="nav-menu" id="nav-menu">
                 <a href="restaurant.html" class="nav-link">Restaurant</a>
-                <a href="rooftop.html" class="nav-link">Rooftop Bar</a>
                 <a href="hotel.html" class="nav-link">Hotel</a>
+                <a href="suites.html" class="nav-link">Suites</a>
                 <a href="lounge.html" class="nav-link">Lounge</a>
-                <a href="nightclub.html" class="nav-link">Nightclub</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </div>
             <div class="hamburger" id="hamburger">
@@ -70,7 +71,7 @@
     <!-- Hero Section -->
     <section class="hero overview-hero">
         <div class="hero-content">
-            <h1 class="hero-title dynamic-text">Timeless Luxury</h1>
+            <h1 class="hero-title dynamic-text">Soft Touch Hotel</h1>
             <p class="hero-subtitle">Five extraordinary venues, one unforgettable destination</p>
             <div class="hero-buttons">
                 <button class="btn btn-primary pulse-animation">Explore Our Venues</button>
@@ -79,7 +80,7 @@
         </div>
         <div class="hero-image">
             <video class="hero-video" src="media/hero.webm" 
-                autoplay loop muted playsinline poster="media/hero.jpg">
+                autoplay loop muted playsinline poster="media/hero-1.webp">
                 Your browser does not support the video tag.
             </video>
         </div>
@@ -90,39 +91,36 @@
         <div class="container">
             <h2 class="section-title">Our Venues</h2>
             <div class="venues-grid">
-                <div class="venue-card" onclick="window.location.href='rooftop.html'">
-                    <img src="media/sky-view-3.jpg" alt="Rooftop Bar" >
+                
+                <div class="venue-card" onclick="window.location.href='hotel.html'">
+                    <img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg" alt="Luxury Hotel">
                     <div class="venue-overlay">
-                        <h3>Rooftop Bar</h3>
-                        <p>Sky-high sophistication with panoramic city views</p>
+                        <h3>Soft Touch Hotel</h3>
+                        <p>Your sanctuary of serenity and sophistication</p>
                     </div>
                 </div>
+
+                <div class="venue-card" onclick="window.location.href='suites.html'">
+                    <img src="media/suites-sitting-room.jpg" alt="Luxury Hotel Suite">
+                    <div class="venue-overlay">
+                        <h3>Soft Touch Suites</h3>
+                        <p>Your private oasis of luxury and comfort</p>
+                    </div>
+                </div>
+
                 <div class="venue-card" onclick="window.location.href='restaurant.html'">
-                    <img src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Fine Dining Restaurant" >
+                    <img src="media/fried-rice.webp" alt="Fine Dining Restaurant" >
                     <div class="venue-overlay">
                         <h3>Fine Dining Restaurant</h3>
                         <p>Culinary excellence in an elegant atmosphere</p>
                     </div>
                 </div>
-                <div class="venue-card" onclick="window.location.href='hotel.html'">
-                    <img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg" alt="Luxury Hotel Suite">
-                    <div class="venue-overlay">
-                        <h3>Timeless Hotel</h3>
-                        <p>Your sanctuary of serenity and sophistication</p>
-                    </div>
-                </div>
+
                 <div class="venue-card" onclick="window.location.href='lounge.html'">
-                    <img src="media/sky-view-1.jpg" alt="Sky View" >
+                    <img src="media/inner-bar.jpg" alt="Softtouch Lounge" >
                     <div class="venue-overlay">
                         <h3>Elegant, Private Lounge</h3>
                         <p>Intimate setting for sophisticated gatherings</p>
-                    </div>
-                </div>
-                <div class="venue-card" onclick="window.location.href='nightclub.html'">
-                    <img src="media/club-night.jpg" alt="Nightclub" >
-                    <div class="venue-overlay">
-                        <h3>Electric Nightclub</h3>
-                        <p>Where luxury meets the underground nightlife scene</p>
                     </div>
                 </div>
             </div>
@@ -135,12 +133,12 @@
             <div class="about-content">
                 <div class="about-text">
                     <h2>A Symphony of Flavors</h2>
-                    <p>At Timeless Luxury, we craft extraordinary dining experiences that transcend the ordinary. Our master chefs blend traditional techniques with innovative approaches, creating dishes that are both familiar and revolutionary.</p>
+                    <p>At Soft Touch Hotel, we craft extraordinary dining experiences that transcend the ordinary. Our master chefs blend traditional techniques with innovative approaches, creating dishes that are both familiar and revolutionary.</p>
                     <p>Every detail, from our hand-selected ingredients to our elegant ambiance, is carefully curated to provide you with an unforgettable journey through taste and sophistication.</p>
                     <div class="stats">
                         <div class="stat">
                             <span class="stat-number">#1</span>
-                            <span class="stat-label">Hottest new Location in Benin</span>
+                            <span class="stat-label">Hottest Location in Benin</span>
                         </div>
                         <div class="stat">
                             <span class="stat-number">5</span>
@@ -153,7 +151,7 @@
                     </div>
                 </div>
                 <div class="about-image">
-                    <img src="media/hero-2.jpg" alt="Chef preparing meal" >
+                    <img src="media/hero-1.webp" alt="Chef preparing meal" >
                 </div>
             </div>
         </div>
@@ -165,29 +163,31 @@
             <h2 class="section-title">Signature Creations & Experiences</h2>
             <div class="dishes-grid">
                 <div class="dish-card">
-                    <img src="media/food/fried-rice.webp" alt="Dessert" >
+                    <img src="media/jollof.webp" alt="Jollof" >
                     <div class="dish-info">
                         <h3>Elegant, Tasty Meals</h3>
                         <p>Indulge in our exquisite dishes, meticulously crafted to delight your palate.</p>
-                        <span class="price">₦5,000</span>
+                        <span class="price">₦4,000</span>
                     </div>
                 </div>
+
                 <!-- Wine/Drink Collection -->
                 <div class="dish-card">
-                    <img src="media/bar/bar-4.webp" alt="Wine Collection" >
+                    <img src="media/bar-4.webp" alt="Wine Collection" >
                     <div class="dish-info">
                         <h3>Wine & Drink Collection</h3>
                         <p>Curated selection of fine wines, champagnes, and signature cocktails from around the world</p>
                         <span class="price">From ₦8,000</span>
                     </div>
                 </div>
+
                 <!-- Hotel Room Feature -->
                 <div class="dish-card">
                     <img src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Hotel Room" >
                     <div class="dish-info">
                         <h3>Luxury Hotel Suite</h3>
                         <p>Experience comfort and elegance in our premium hotel suites, perfect for business or leisure stays</p>
-                        <span class="price">From ₦20,000/night</span>
+                        <span class="price">From ₦15,000/night</span>
                     </div>
                 </div>
             </div>
@@ -198,13 +198,12 @@
     <section id="contact" class="contact">
         <div class="container">
             <div class="map-prominent" style="margin-bottom: 2.5rem; text-align: center;">
-                <h2 style="font-size:2rem; margin-bottom:1rem;">Find Us</h2>
-                <iframe 
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.659952410153!2d5.615893274044582!3d6.308327725628363!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1040d3000dfdac51%3A0x42b49ca675206bda!2sTimeless%20luxury-Benin!5e0!3m2!1sen!2sng!4v1755189213915!5m2!1sen!2sng"
-                    width="90%" height="400" style="border:0; border-radius: 16px; box-shadow:0 4px 24px rgba(0,0,0,0.12); max-width:900px;" 
-                    allowfullscreen=""  referrerpolicy="no-referrer-when-downgrade">
+                <h2 style="font-size:2rem; margin-bottom:1rem;" >Find Us</h2>
+                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.9304174553017!2d5.60473357499187!3d6.402966593587705!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1040d3b6f7092e95%3A0x1543ab58ee3ff3d9!2sSoft%20Touch%20Hotel%20and%20Suites!5e0!3m2!1sen!2sng!4v1756915795472!5m2!1sen!2sng"
+                    width="600" height="450" style="border:0;" allowfullscreen="" 
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade">
                 </iframe>
-                <div style="margin-top:1rem; font-size:1.1rem; color:#ffffff;">63, Ihama road, GRA, Benin City, Nigeria</div>
+                <div style="margin-top:1rem; font-size:1.1rem; color:#ffffff;"> 3, 24th street, EDPA Quarters, Benin City, Nigeria</div>
             </div>
             <div class="contact-content">
                 <div class="contact-info">
@@ -213,14 +212,9 @@
                     <div class="contact-details">
                         <div class="contact-item">
                             <h4>Reservations</h4>
-                            <p>07086137054</p>
+                            <p>0813 270 0321</p>
                         </div>
-                        <!-- <div class="contact-item">
-                            <h4>Hours</h4>
-                            <p>Monday - Thursday: 5:00 PM - 11:00 PM<br>
-                               Friday - Saturday: 5:00 PM - 12:00 AM<br>
-                               Sunday: 5:00 PM - 10:00 PM</p>
-                        </div> -->
+                        
                     </div>
                 </div>
                 <div class="contact-form">
@@ -283,9 +277,9 @@
                             <circle cx="25" cy="25" r="23" stroke="#FFDF00" stroke-width="2" fill="none"/>
                             <path d="M15 20h20M15 25h20M15 30h20" stroke="#FFDF00" stroke-width="1.5" stroke-linecap="round"/>
                             <circle cx="25" cy="25" r="8" stroke="#FFDF00" stroke-width="1" fill="none"/>
-                            <text x="25" y="42" text-anchor="middle" fill="#FFDF00" font-size="6" font-family="serif">TL</text>
+                            <text x="25" y="42" text-anchor="middle" fill="#FFDF00" font-size="6" font-family="serif">ST</text>
                         </svg>
-                        <span>Timeless Luxury</span>
+                        <span>Soft Touch Hotel</span>
                     </div>
                     <p>Creating extraordinary dining experiences since 2025</p>
                 </div>
@@ -293,38 +287,37 @@
                     <h4>Quick Links</h4>
                     <ul>
                         <li><a href="restaurant.html">Restaurant</a></li>
-                        <li><a href="rooftop.html">Rooftop Bar</a></li>
                         <li><a href="hotel.html">Hotel</a></li>
+                        <li><a href="suites.html">Suites</a></li>
                         <li><a href="lounge.html">Lounge</a></li>
-                        <li><a href="nightclub.html">Nightclub</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h4>Contact</h4>
                     <ul>
-                        <li>09074056338</li>
+                        <li>0813 270 0321</li>
                         <li>info@timelessluxury.com</li>
-                        <li>63, Ihama road, GRA, Benin City, Nigeria</li>
+                        <li> 3, 24th street, EDPA Quarters, Benin City, Nigeria</li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h4>Follow Us</h4>
                     <div class="social-links">
                             <a href="https://www.instagram.com/timelessluxurybenincity" target="_blank"><i class="fab fa-instagram" style="color: #E4405F;"></i></a>
-                            <a href="https://vt.tiktok.com/ZSSoeafyb" target="_blank"><i class="fab fa-tiktok" style="color: #e9e7e7;"></i></a>
-                            <a href="https://t.snapchat.com/spEiKUmt" target="_blank"><i class="fab fa-snapchat" style="color: #FFFC00;"></i></a>
-                            <a href="https://www.facebook.com/share/r/1C7mgf7an5/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook" style="color: #1877F3;"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-tiktok" style="color: #e9e7e7;"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-snapchat" style="color: #FFFC00;"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-facebook" style="color: #1877F3;"></i></a>
                      </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Timeless Luxury. All rights reserved. | Designed by Elikiba&trade;</p>
+                <p>&copy; 2025 Soft Touch Hotel. All rights reserved. | Designed by Elikiba&trade;</p>
             </div>
         </div>
     </footer>
 
     <!-- WhatsApp Float Button -->
-    <a href="https://wa.me/23409074056338" class="whatsapp-float" target="_blank" aria-label="Contact us on WhatsApp">
+    <a href="https://wa.me/2347067826432" class="whatsapp-float" target="_blank" aria-label="Contact us on WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
 
